@@ -23,11 +23,11 @@ For more information, including configuration details, please see the Template p
 
 Similar to the default, this template allows for pictures with specific names to be uploaded using the media manager and serve as site icons, etc. These images have to be uploaded either to the root directory, or into the `:wiki:` namespace.
 
-> Note on SVG images: by default, the media manager does not allow the upload of SVG images. To use them, please add a configuration setting in `mime.local.conf`. Please see MIME Configuration for more information.
+> **Note on SVG images:** by default, the media manager does not allow the upload of SVG images. To use them, please add a configuration setting in ``mime.local.conf``. Please see DokuWiki’s [MIME Configuration page](https://www.dokuwiki.org/mime) for more information on how to do this.
 
-**Site logo:** this is the logo that appears in the top-left corner of every page. Note that this template uses a different default size (64×64 pixels) than the standard template. This file can be named “`logo.svg`” or “`logo.png`” (the preferred format is SVG).
+**Site logo:** this is the logo that appears in the top-left corner of every page. Note that this template uses a different default size (64×64 pixels) than the standard template. This file can be named “`logo.svg`” or “`logo.png`”, depending on the file format (the preferred format is SVG).
 
-**Favicon:** This is the icon used by the browser, e.g. for bookmarks and/or tabs. This should either be in [Windows Icon Format](https://en.wikipedia.org/wiki/ICO%20(file%20format)) (containing a set of 16, 24 and 48 pixels size icons), PNG, or SVG. The preferred format is Windows Icon, but SVG is the most flexible size. This should be named “`favicon.ico`”, “`favicon.png`” or “`favicon.svg`”.
+**Favicon:** This is the icon used by the browser, e.g. for bookmarks and/or tabs. This should either be in [Windows Icon Format](https://en.wikipedia.org/wiki/ICO%20(file%20format)) (containing a set of 16, 24 and 48 pixels size icons), PNG, or SVG. The preferred format is _Windows Icon_, but SVG is of course more flexible. This should be named “`favicon.ico`”, “`favicon.png`” or “`favicon.svg`”.
 
 **Apple Touch Icon:** Used by iOS devices when the user places a bookmark on the homescreen. This should be a 180×180 pixels PNG file named “apple-touch-icon.png”.
 
