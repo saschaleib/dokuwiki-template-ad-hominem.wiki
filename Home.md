@@ -2,7 +2,10 @@
 
 This is an attempt to create a very simple and lightweight template for [Dokuwiki](https://www.dokuwiki.org/dokuwiki) that stays true to the ideas of the original design, but modernizes the code and improve on the usability.
 
-![Preview in light mode](http://ad.hominem.info/img/template-screenshot_01.png)![Preview in dark mode](http://ad.hominem.info/img/template-screenshot_03.png)
+## Preview
+![Preview in both light and dark mode](http://ad.hominem.info/img/template-screenshot_04.jpg)
+The above image shows how the template looks like, both in _light _and in _dark_ mode.
+
 
 It was designed to work for my DokuWiki site [of the same name](https://ad.hominem.info) but may be useful for others, too.
 
@@ -81,7 +84,7 @@ If you are using **custom CSS** (e.g. in `config/userstyle.css`), you may have t
         …
     }
 
-Within this block, you can then redefine the colours. Remember that the _less _variables are all available here. So for example, if you are using the [Redirect Plugin](https://www.dokuwiki.org/plugin:redirect), and you would like the redirection notices to appear with a dark background, you could simply add the following line within the media query block:
+Within this block, you can then redefine the colours. Remember that the _less_ variables are all available here. So for example, if you are using the [Redirect Plugin](https://www.dokuwiki.org/plugin:redirect), and you would like the redirection notices to appear with a dark background, you could simply add the following line within the media query block:
 
     .noteredirect { background-color: @ini_background_site_dark; }
 
