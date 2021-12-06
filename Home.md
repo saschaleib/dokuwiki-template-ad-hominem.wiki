@@ -23,7 +23,7 @@ For more information, including configuration details, please see the Template p
 
 Similar to the default, this template allows for pictures with specific names to be uploaded using the media manager and serve as site icons, etc. These images have to be uploaded either to the root directory, or into the `:wiki:` namespace.
 
-> **Note on SVG images:** by default, the media manager does not allow the upload of SVG images. To use them, please add a configuration setting in ``mime.local.conf``. Please see DokuWiki’s [MIME Configuration page](https://www.dokuwiki.org/mime) for more information on how to do this.
+> **Note on SVG images:** by default, the media manager does not allow the upload of SVG images. To use them, please add a configuration setting in ``mime.local.conf``. It is enough to create this file in your ``config`` directory (if it does't already exist) and add one line: ``svg     image/svg+xml`` to enable SVG uploads. Please see DokuWiki’s [MIME Configuration page](https://www.dokuwiki.org/mime) for more information on how to do this.
 
 **Site logo:** this is the logo that appears in the top-left corner of every page. Note that this template uses a different default size (64×64 pixels) than the standard template. This file can be named “`logo.svg`” or “`logo.png`”, depending on the file format (the preferred format is SVG).
 
@@ -59,13 +59,13 @@ There is a footer section reserved for a static HTML file called “`footer.html
 
 ### Dark Mode
 
-The next version, probably numbered `0.40`, will introduce a new “dark mode” that follows the users’ operating system's setting for the visual mode. In other words: if visitors have “dark mode” enabled on their devices, the site will be in dark mode to blend in with the rest of the UI.
+Starting from version `0.4.0`, the template supports a client-side “dark mode”. In other words: if visitors have “dark mode” enabled on their devices, the site will be in dark mode to blend in with the rest of the UI.
 
-As a site owner, this comes “for free”, i.e. you don't have to do anything to activate it, but that also means that you can not really disable it either (other than staying with version `0.33`).
+As a site owner, this comes “for free”, i.e. you don't have to do anything to activate it, but that also means that you can not really disable it either (other than staying with version `0.3.3`).
 
 However, there are a few possible issues to be aware of:
 
-* If you used the “Template Style Settings” to override the default colours, notably to create a custom “dark” appearance, the time when you update to 0.40 would be a good time to review these settings.
+* If you used the “Template Style Settings” to override the default colours, notably to create a custom “dark” appearance, the time when you update to 0.4.0 would be a good time to review these settings.
 
 * If possible, create images in a way that they also work with dark backgrounds. Especially if you use transparency, it would be good to test and see how these look like with a much darker background.
 
