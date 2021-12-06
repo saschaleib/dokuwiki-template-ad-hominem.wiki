@@ -2,6 +2,8 @@
 
 This is an attempt to create a very simple and lightweight template for [Dokuwiki](https://www.dokuwiki.org/dokuwiki) that stays true to the ideas of the original design, but modernizes the code and improve on the usability.
 
+![Preview in light mode](http://ad.hominem.info/img/template-screenshot_01.png)![Preview in dark mode](http://ad.hominem.info/img/template-screenshot_03.png)
+
 It was designed to work for my DokuWiki site [of the same name](https://ad.hominem.info) but may be useful for others, too.
 
 For more information, including configuration details, please see the Template page, on the DokuWiki site: https://www.dokuwiki.org/template:ad-hominem
