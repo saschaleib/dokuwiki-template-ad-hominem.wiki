@@ -4,6 +4,7 @@ This is an attempt to create a very simple and lightweight template for [Dokuwik
 
 ## Preview
 ![Preview in both light and dark mode](http://ad.hominem.info/img/template-screenshot_04.jpg)
+
 The above image shows how the template looks like, both in _light _and in _dark_ mode.
 
 
