@@ -2,15 +2,14 @@
 
 This is an attempt to create a very simple and lightweight template for [Dokuwiki](https://www.dokuwiki.org/dokuwiki) that stays true to the ideas of the original design, but modernizes the code and improve on the usability.
 
-## Preview
-![Preview in both light and dark mode](http://ad.hominem.info/img/template-screenshot_04.jpg)
-
-The above image shows how the template looks like, both in _light _and in _dark_ mode.
-
-
 It was designed to work for my DokuWiki site [of the same name](https://ad.hominem.info) but may be useful for others, too.
 
 For more information, including configuration details, please see the Template page, on the DokuWiki site: https://www.dokuwiki.org/template:ad-hominem
+
+## Preview
+![Preview in both light and dark mode](http://ad.hominem.info/img/template-screenshot_04.jpg)
+
+The above image shows how the template looks like, both in _light_ and in _dark_ mode.
 
 ## Features
 
