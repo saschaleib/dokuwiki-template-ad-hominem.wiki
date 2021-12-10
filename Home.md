@@ -24,6 +24,14 @@ The above image shows how the template looks like, both in _light_ and in _dark_
 *  New: the next version is going to have a user-controlled “dark mode”. Get ready!
 
 ## Configuration
+### Site Options
+
+There is a small number of general options added to the Site’s “Configuration Settings” page: You can find them under the heading “Template” (typically the last section in the page).
+
+* **Allow a client-side dark mode** (default: “allow”) – this option allows you to completely disable the alternative "dark mode". Only use this when the dark mode would render the site unusable, as a light mode for users who expect to see the site in dark mode can be very distracting.
+
+* **Show current page in hierarchical breadcrumbs** (default: “don’t show”) – by default, this template does not repeat the title of the current page in the breadcrumbs (since it is also visible as a headline, just underneath the breadcrumbs). With this option, you can choose to display it as a text label, or as a link (referring to the current page!). 
+
 ### Icons
 
 Similar to the default, this template allows for pictures with specific names to be uploaded using the media manager and serve as site icons, etc. These images have to be uploaded either to the root directory, or into the `:wiki:` namespace.
