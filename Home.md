@@ -31,7 +31,9 @@ There is a small number of general options added to the Site’s “Configuratio
 
 * **Allow a client-side dark mode** (default: “allow”) – this option allows you to completely disable the alternative "dark mode". Only use this when the dark mode would render the site unusable, as a light mode for users who expect to see the site in dark mode can be very distracting.
 
-* **Show current page in hierarchical breadcrumbs** (default: “don’t show”) – by default, this template does not repeat the title of the current page in the breadcrumbs (since it is also visible as a headline, just underneath the breadcrumbs). With this option, you can choose to display it as a text label, or as a link (referring to the current page!). 
+* **Show current page in hierarchical breadcrumbs** (default: “don’t show”) – by default, this template does not repeat the title of the current page in the breadcrumbs (since it is also visible as a headline, just underneath the breadcrumbs). With this option, you can choose to display it as a text label, or as a link (referring to the current page!).
+
+IN addition, there are now three options for controlling the "Cookies" banner. These are explained below.
 
 ### Cookies Banner
 
@@ -101,9 +103,7 @@ It is generally a good idea to try out dark mode with the new template version y
 
 If you are using **custom CSS** (e.g. in `config/userstyle.css`), you may have to adapt it to a fit with the alternative style. The same is true for most (all?) extensions that may not be ready for dark mode yet. The easiest way to do so it to add a media query block, e.g. to `config/userstyle.css`, e.g. looking as follows:
 
-    @media (prefers-color-scheme: dark) {
-        …
-    }
+    @media (prefers-color-scheme: dark) { … }
 
 Within this block, you can then redefine the colours. Remember that the _less_ variables are all available here. So for example, if you are using the [Redirect Plugin](https://www.dokuwiki.org/plugin:redirect), and you would like the redirection notices to appear with a dark background, you could simply add the following line within the media query block:
 
