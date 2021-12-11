@@ -21,7 +21,8 @@ The above image shows how the template looks like, both in _light_ and in _dark_
 *  Neatly formatted and standards-compliant code (where possible – the main page text comes from the DokuWiki renderer and that's out of my control).
 *  Makes better use of larger screens (target is half of a 4K screen), but because the template is fully responsive, smaller is no problem (down to ca. 360px wide)
 *  improvements to edit view, media manager, etc.
-*  New: the next version is going to have a user-controlled “dark mode”. Get ready!
+*  Dark mode (controlled by the visitors' system settings)
+*  Built-in "Cookies"-banner, fully configurable (and can also be disabled, of course)
 
 ## Configuration
 ### Site Options
@@ -31,6 +32,18 @@ There is a small number of general options added to the Site’s “Configuratio
 * **Allow a client-side dark mode** (default: “allow”) – this option allows you to completely disable the alternative "dark mode". Only use this when the dark mode would render the site unusable, as a light mode for users who expect to see the site in dark mode can be very distracting.
 
 * **Show current page in hierarchical breadcrumbs** (default: “don’t show”) – by default, this template does not repeat the title of the current page in the breadcrumbs (since it is also visible as a headline, just underneath the breadcrumbs). With this option, you can choose to display it as a text label, or as a link (referring to the current page!). 
+
+### Cookies Banner
+
+This template has its own, built-in "Cookies"-banner. This function is heavily inspired by Michal Koutný's "[cookielaw](https://www.dokuwiki.org/plugin:cookielaw)" plugin, but it is much better integrated into the template design, and of course fully configurable.
+
+There are three settings that control the behaviour of this 
+
+  * "Display the Cookie message banner": can be either "Don't show", "Show on top of page" and "Show on bottom of page". The first option disables the banner altogether.
+
+  * "The message to display on the Cookie banner": This is a free-text field that allows you to set the text to display. This text is directly copied into a `<p>` context in the banner, without escaping. That means you can insert some (inline) HTML for formatting, if needed.
+
+  * "Link to the “More information” page": this is either an internal or external address that the "More information" link shall link to. Internal addresses should look like, e.g. ''about:cookies'' (this is also the default), external addresses start with either `http://` or `https://`...
 
 ### Icons
 
