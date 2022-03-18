@@ -33,7 +33,11 @@ There is a small number of general options added to the Site’s “Configuratio
 
 * **Show current page in hierarchical breadcrumbs** (default: “don’t show”) – by default, this template does not repeat the title of the current page in the breadcrumbs (since it is also visible as a headline, just underneath the breadcrumbs). With this option, you can choose to display it as a text label, or as a link (referring to the current page!).
 
-IN addition, there are now three options for controlling the "Cookies" banner. These are explained below.
+The following three options are for controlling the "Cookies" banner. These are explained below.
+
+* **Override the homepage link** (default: empty) – this allows to set a different link to be treated as "home". This affects the links on the site logo and title. Setting this also adds a different "home" icon in the "You are here" navigation (i.e. the homepage link will become a "normal" item in the list).
+
+Links can be internal ":about:landing" (note that this has to begin with a colon) or as URL (e.g. "/index_html" or "http://mysite.org/").
 
 ### Cookies Banner
 
