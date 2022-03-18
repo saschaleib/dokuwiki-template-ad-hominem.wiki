@@ -23,6 +23,7 @@ The above image shows how the template looks like, both in _light_ and in _dark_
 *  improvements to edit view, media manager, etc.
 *  Dark mode (controlled by the visitors' system settings)
 *  Built-in "Cookies"-banner, fully configurable (and can also be disabled, of course)
+*  Allows to override the homepage link for better integration into sites where DokuWiki only handles a sub-site.
 
 ## Configuration
 ### Site Options
