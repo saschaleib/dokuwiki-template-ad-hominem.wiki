@@ -2,22 +2,22 @@
 
 This is an attempt to create a very simple and lightweight template for [Dokuwiki](https://www.dokuwiki.org/dokuwiki) that stays true to the ideas of the original design, but modernizes the code and improve on the usability.
 
-It was designed to work for my own DokuWiki sites: [Ad Hominem Info](https://ad.hominem.info) and [Denkfehler Online](https://denkfehler.online/). I hope this is useful for you, too.
+This template was originally designed for my own web site of the same name (ad.hominem.info), which has meanwhile migrated to two other sites, namely [Denkfehler Online](https://denkfehler.online/) and [FallaciesOnline](https://fallacies.online/). These also serve as showcases of all of its features.
 
 For more information, including configuration details, please see the Template page, on the DokuWiki site: https://www.dokuwiki.org/template:ad-hominem
 
 ## Preview
 ![Preview in both light and dark mode](http://ad.hominem.info/img/template-screenshot_04.jpg)
 
-The above image shows how the template looks like, both in _light_ and in _dark_ mode.
+The above image shows how the template looks like, both in _light_ and in _dark_ mode with the default colours.
 
-## Features
+## Main features
 
 *  Prominent search field with preloading search results.
 *  Collapsible sidebar and table of contents.
 *  Link preview: title and first paragraph of the linked page is shown in the title text (yes, this also works for Wikipedia links!)
-*  Refined print view.
-*  Tries to implement [WCAG 2.1](https://www.w3.org/TR/WCAG21/) Level AA (not quite there yet, but this is definitely a goal!)
+*  Refined print view, with an optional "compact" mode for very neat printouts.
+*  Tries to implement [WCAG 2.1](https://www.w3.org/TR/WCAG21/) Level AA (targetting certain AAA features, where easily achievable)
 *  Neatly formatted and standards-compliant code (where possible – the main page text comes from the DokuWiki renderer and that's out of my control).
 *  Makes better use of larger screens (target is half of a 4K screen), but because the template is fully responsive, smaller is no problem (down to ca. 360px wide)
 *  improvements to edit view, media manager, etc.
@@ -52,11 +52,9 @@ There are three settings that control the behaviour of this
 
   * "Link to the “More information” page": this is either an internal or external address that the "More information" link shall link to. Internal addresses should look like, e.g. ''about:cookies'' (this is also the default), external addresses start with either `http://` or `https://`...
 
-### Icons
+### Logos and icons
 
-Similar to the default, this template allows for pictures with specific names to be uploaded using the media manager and serve as site icons, etc. These images have to be uploaded either to the root directory, or into the `:wiki:` namespace.
-
-> **Note on SVG images:** by default, the media manager does not allow the upload of SVG images. To use them, please add a configuration setting in ``mime.local.conf``. It is enough to create this file in your ``config`` directory (if it does't already exist) and add one line: ``svg     image/svg+xml`` to enable SVG uploads. Please see DokuWiki’s [MIME Configuration page](https://www.dokuwiki.org/mime) for more information on how to do this.
+Similar to the default template, this template allows for pictures with specific names to be uploaded using the media manager and serve as site icons, etc. These images have to be uploaded either to the root directory, or into the `:wiki:` namespace.
 
 **Site logo:** this is the logo that appears in the top-left corner of every page. Note that this template uses a different default size (64×64 pixels) than the standard template. This file can be named “`logo.svg`” or “`logo.png`”, depending on the file format (the preferred format is SVG).
 
@@ -92,13 +90,11 @@ There is a footer section reserved for a static HTML file called “`footer.html
 
 ### Dark Mode
 
-Starting from version `0.4.0`, the template supports a client-side “dark mode”. In other words: if visitors have “dark mode” enabled on their devices, the site will be in dark mode to blend in with the rest of the UI.
+A key feature of this template is an automatic "[dark mode](https://en.wikipedia.org/wiki/Light-on-dark_color_scheme)". This means that the site will follow the dark mode preferences of the visitor's computer. 
 
-As a site owner, this comes “for free”, i.e. you don't have to do anything to activate it, but that also means that you can not really disable it either (other than staying with version `0.3.3`).
+While it is possible to disable this feature in the site settings (i.e. to always use _light mode_, regardless of visitors' preferences), it is recommended to allow this feature for a better integration into the end-user environment. This feature comes "for free" to the site owner, but there are some possible implications that you need to be aware of:
 
-However, there are a few possible issues to be aware of:
-
-* If you used the “Template Style Settings” to override the default colours, notably to create a custom “dark” appearance, the time when you update to 0.4.0 would be a good time to review these settings.
+* not all plugins are fully cocmpatible with this feature. Check your site thoroughly to make sure it works both in dark and in light mode.
 
 * If possible, create images in a way that they also work with dark backgrounds. Especially if you use transparency, it would be good to test and see how these look like with a much darker background.
 
@@ -121,3 +117,30 @@ In this case, all these illustrations were in an `<aside>` block, and a simple C
     main aside figure img { filter: invert(.67); }
 
 Of course, your mileage with this technique may vary. In any case it is worth exploring the various filtering possibilities to see which may help in your case: [CSS Filter on MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/filter).
+
+### Print modes
+
+A lot of work went into making sure that site visitors can print the pages in reasonable quality. 
+
+The **standard print mode** is designed to resemble to page on screen, while modifying certain parts in a way that it is more useful for print.
+
+There are pre-defined classes that can be used (e.g. together with the Wrap plugin) to modify specific sections:
+
+* `noprint` = this section will _not _appear in print, only on screen.
+* `print-only` = this section will _not _appear on screen, only on printed pages.
+
+Alternatively, there is an optional **compact mode**, which can be selected in the template settings. This option can result in visually very pleasing print layouts, but may require some additional work from the editor to make sure it works as expected.
+
+The most distinguishing feature of this mode is the two-column layout, which makes this mode most suitable for text-heavy pages. 
+
+In addition, this mode uses a sligntly smaller font size (possible because of the shorter measure used here) and no paragraph spacing, except for headlines. Of course, the appropriate paragraphs use a first-line indent to make reading easier.
+
+The following elements break the two-column layout and thus start a new section:
+
+* headlines of level 1 and 2 (h1 and h2)
+* `<figure>` blocks (inserted as HTML code)
+* the class `print-wide` applied to any block-level element (e.g. via Wrap)
+
+This behaviour of the `<figure>` tag can be overriden by adding the class `print-narrow`.
+
+Be aware that using the `compact` print view will add some workload to the editor. If this is worth the result is something that depends on a lot of factors, not least your content, your target group, and the technical abilities of the editor/webmaster.
